@@ -5,7 +5,10 @@ import SkuraCafe from "../assets/SakuraCafe.png";
 
 const Project = () => {
   return (
-    <section id='Project' className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 py-20 ">
+    <section
+      id="Project"
+      className="max-w-7xl mx-auto px-6 md:px-12 lg:px-20 py-20 "
+    >
       <div className="flex flex-col items-center">
         <p className="text-sm font-semibold uppercase tracking-[0.2em] text-violet-400">
           Featured Projects
@@ -31,9 +34,14 @@ const Project = () => {
           </div>
 
           <div className="flex justify-center items-center w-full gap-2 p-5 ">
-            <button className="flex items-center justify-center gap-2 w-full font-medium bg-[#7C3AED] text-white rounded-xl py-3 px-8 hover:bg-[#6207ff] transition duration-300 cursor-pointer ">
+            <a
+              href="https://karanflix-project.netlify.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full font-medium bg-[#7C3AED] text-white rounded-xl py-3 px-8 hover:bg-[#6207ff] transition duration-300 cursor-pointer "
+            >
               View Project <ArrowUpRight size={18} />
-            </button>
+            </a>
           </div>
         </div>
 
@@ -51,9 +59,14 @@ const Project = () => {
           </div>
 
           <div className="flex justify-center items-center w-full gap-2 p-5 ">
-            <button className="flex items-center justify-center gap-2 w-full font-medium bg-[#7C3AED] text-white rounded-xl py-3 px-8 hover:bg-[#6207ff] transition duration-300 cursor-pointer ">
+            <a
+              href="https://sukaracafe.netlify.app"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 w-full font-medium bg-[#7C3AED] text-white rounded-xl py-3 px-8 hover:bg-[#6207ff] transition duration-300 cursor-pointer "
+            >
               View Project <ArrowUpRight size={18} />
-            </button>
+            </a>
           </div>
         </div>
       </div>
