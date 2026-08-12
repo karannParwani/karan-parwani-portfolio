@@ -24,10 +24,10 @@ function App() {
 
   const scrollTop = () => {
     window.scrollTo({
-      top:0,
-      behavior: "smooth"
-    })
-  }
+      top: 0,
+      behavior: "smooth",
+    });
+  };
   return (
     <>
       <Navbar />

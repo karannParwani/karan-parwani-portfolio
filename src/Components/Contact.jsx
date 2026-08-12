@@ -1,5 +1,7 @@
 import React, { useState } from "react";
 import { useForm } from "react-hook-form";
+import emailjs from "@emailjs/browser";
+
 // import "./App.css";
 
 import {
@@ -27,16 +29,34 @@ const Contact = () => {
     formState: { errors },
   } = useForm();
 
-  const onSubmit = (data) => {
-    localStorage.setItem("contactForm", JSON.stringify(data));
+  const onSubmit = async (data) => {
+    try {
+      await emailjs.send(
+        "service_9e8aqrv",
+        "template_loqkwmd",
+        data,
+        "TtPOhK1dCozPLkidy",
+      );
 
-    reset();
+      await emailjs.send(
+        "service_9e8aqrv",
+        "template_5gzhihr",
+        data,
+        "TtPOhK1dCozPLkidy",
+      );
 
-    setSubmitted(true);
+      localStorage.setItem("contactForm", JSON.stringify(data));
 
-    setTimeout(() => {
-      setSubmitted(false);
-    }, 2000);
+      reset();
+
+      setSubmitted(true);
+
+      setTimeout(() => {
+        setSubmitted(false);
+      }, 2000);
+    } catch (error) {
+      console.error("EmailJS Error:", error);
+    }
   };
 
   return (
